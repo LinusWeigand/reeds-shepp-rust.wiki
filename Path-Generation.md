@@ -1,9 +1,3 @@
-
----
-
-## Path-Generation.md
-
-```markdown
 # Path Generation
 
 This section describes how paths are generated and selected in the library.
